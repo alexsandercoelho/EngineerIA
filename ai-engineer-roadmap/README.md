@@ -204,4 +204,4 @@ Comece pelos [fundamentos](./01-fundamentals/). Consulte o README de cada módul
 
 ## Licença
 
-[Licença MIT e créditos do material original](./LICENSE).
+[Licença MIT](./LICENSE).

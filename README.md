@@ -13,4 +13,4 @@ Repositório de estudos e projetos de engenharia de IA.
 | [Fine-tuning](./ai-engineer-roadmap/05-fine-tuning/) | Preparar dados, treinar e avaliar modelos |
 | [Modelos de decisão](./ai-engineer-roadmap/06-decision-models/) | Classificar opções e implementar decisões tipadas |
 
-Consulte as [instruções de instalação](./ai-engineer-roadmap/#instalação) e os [créditos da trilha](./ai-engineer-roadmap/LICENSE).
+Consulte as [instruções de instalação](./ai-engineer-roadmap/#instalação).
